@@ -37,7 +37,7 @@ class DharaniKumar:
 # 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,react,nodejs,mongodb,postgresql,git,github,vscode,docker,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,mongodb,sql,git,github,vscode,docker,html,css" />
 </p>
 
 <p align="center">
@@ -139,15 +139,15 @@ Autonomous AI assistant using tools & workflows.
 # 💬 Connect With Me
 
 <p align="left">
-<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="blank">
+<a href="www.linkedin.com/in/paila-dharani-kumar-32587b266" target="blank">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
-<a href="https://github.com/YOUR_USERNAME" target="blank">
+<a href="https://github.com/2203031240971" target="blank">
 <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" />
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:pdharanikumar.com">
 <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 </p>
